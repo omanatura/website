@@ -89,7 +89,7 @@ const Footer = async () => {
               </div>
               <div className="ml-[18px]">
                 <Link
-                  href={`/`}
+                  href={`mailto:${main.email}`}
                   target="_blank"
                   className="text-[14px] font-medium text-[#fff]"
                 >
