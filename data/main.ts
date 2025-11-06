@@ -3,7 +3,7 @@ export const main = {
     "site":"https://www.omanatura.con",
     "phoneNumber":"+506 8959 3866",
     "waLink":"https://wa.me/50689593866",
-    "email":'info@omanatura.com',
+    "email":'omanatura.dev@gmail.com',
     "address":"La Fortuna, San Carlos, Costa Rica",
     "socialNetworks":[
         {
